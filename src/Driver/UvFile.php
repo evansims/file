@@ -152,10 +152,6 @@ final class UvFile extends Internal\QueuedWritesFile
     {
         $length = \strlen($data);
 
-        if ($length === 0) {
-            return Future::complete();
-        }
-
         $fh = $this->getFileHandle();
 
         $deferred = new DeferredFuture;
